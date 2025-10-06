@@ -1,0 +1,161 @@
+body{
+    font-family: "Roboto Condensed", sans-serif;
+    margin: 0;
+    background-color:rgb(255, 239, 233);
+}
+
+header{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: larger;
+    color:chocolate ;
+    text-align: center;
+    line-height: 0.5;
+    padding: 10px 0;
+}
+
+ header h4{
+    font-family:"Roboto Condensed", sans-serif;
+    background-color:black;
+    margin: 0;
+    padding: 20px;
+    color: white;
+}
+
+header nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+}
+header nav ul li{
+    margin: 0 5px;
+}
+header nav ul li a{
+    font-family: "Roboto Condensed", sans-serif;
+    color:cornflowerblue;
+    font-weight: 600;
+    margin: 2px;
+    text-decoration: none;
+}
+nav ul li a:hover{
+    color:blue;
+}
+
+article #imgBienvenida{
+    width: 100%;
+    height: auto;
+    padding: 0;
+    margin: 0;
+    justify-items: center;
+}
+ article #imgBienvenida img{
+    width: 1550px;
+    height: 500px;
+}
+video{
+    width: 450px;
+    height: 300px;
+    padding:  0 1000px;
+}
+
+article #Bienvenida{
+    background-color: white;
+    padding: 0 30px;
+}
+article #Bienvenida p{
+    text-align: center;
+    padding-bottom: 20px;
+}
+article #Bienvenida h2{
+    margin: 10px;
+    padding-top: 20px;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: blue    
+}
+
+img{
+    width: 350px;
+    height: auto;
+}
+h2{
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #333;
+}
+#cursos{
+    background-color: white;
+    padding: 20px;
+    margin: 10px;
+}
+#cursosDisponibles{
+    color: white;
+    display: flex;
+    justify-content: center;   
+}
+
+article{
+    background-color:cadetblue;
+    margin: 10px;
+    border-radius: 8px;
+    text-align: center;
+    padding: 20px;
+}
+
+fieldset{
+    color: white;
+    text-align: left;
+}
+legend{
+    color: white;
+    text-align: left;
+}
+
+aside{
+    background-color:#333;
+    width: 430px;
+    height: 430px;
+    padding: 4px;
+    margin: 15px 5px 15px 4px;
+    margin-bottom: 0px;
+    border-radius: 0px;
+}
+aside h4{
+    color: white;
+    text-align: center;
+}
+#contacto{
+    background-color: white;
+    padding: 15px 15px 15px 15px;
+    margin: 0px 15px 15px 480px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 5px rgba(20, 6, 110, 0.705)
+}
+#info{
+    background-color: white;
+    padding: 15px 15px 15px 15px;
+    margin: 0px 15px 15px 480px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 5px rgba(20, 6, 110, 0.705)
+}
+#final h2{
+    padding-left: 100px;
+}
+footer{
+    background-color: #333;
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+
+.fab{
+    color: white;
+    font-size: 40px;
+    margin: 50px;    
+}
+.fab:hover{
+    color:blue;
+}

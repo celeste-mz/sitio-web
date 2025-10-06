@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <title>Registro - Global Lingua</title>
+</head>
+
+<body>
+     <header>
+        <h1>Global Lingua</h1>
+        <h4>Academia de idiomas</h4>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="01_cursos.html">Cursos</a></li>
+                <li><a href="02_registro.html">Registro</a></li>
+                <li><a href="03_contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+    <article id="formulario">
+            <h1>Registro para aspirantes</h1>
+
+            <fieldset>
+            <legend>Ingresa tus datos</legend> 
+            <label for="nombre">Nombre Completo:</label>
+            <input name="nombre" type="text" placeholder="Ingresa tu nombre" required>
+            <br>
+            <label for="edad">Edad:</label>
+            <input name="edad" type="number" placeholder="Ingresa tu edad" min="0" max="100">
+            <br>
+            <label for="fechaNacimiento">Fecha de Nacimiento:</label>
+            <input name="fechaNacimiento" type="date">
+            <br>
+            <label for="gen">Género:</label>
+            <input name="gen" type="radio"> Femenino
+            <input name="gen" type="radio"> Masculino
+            <input name="gen" type="radio"> Otro
+            </fieldset>
+
+            <fieldset>
+                <legend>Elige un correo y crea una contraseña</legend>
+                <label for="emal">Correo electronico:</label>
+            <input name="email" type="text" placeholder="Ingresa tu email">
+            <br>
+            <label for="contra">Contraseña:</label>
+            <input name="contra" type="password" placeholder="Ingresa tu contraseña">
+            <br>
+            <label for="confirma">Confirma tu contraseña:</label>
+            <input name="confirma" type="password" placeholder="Confirma tu contraseña">
+            </fieldset>
+
+            <fieldset>
+                <legend>Llena los siguientes campos:</legend>
+                <label for="idioma">¿Qué idiomas te gustaría aprender?</label>
+                <br>
+            <input name="idioma" type="checkbox"> Inglés
+            <input name="idioma" type="checkbox"> Francés
+            <input name="idioma" type="checkbox"> Alemán
+            <label for="otro">Otro:</label>
+            <input name="otro" type="text" placeholder="Ingresalo">
+             <br>
+             <label for="nivel">Nivel actual:</label>
+            <select id="musica" id="musica">
+                <option value="1">Principiante</option>
+                <option value="2">Básico</option>
+                <option value="3">Intermedio</option>
+                <option value="4">Avanzado</option>
+                </select>
+            </fieldset>
+
+            <input type="submit" value="Confirmar">
+            </form>
+        </article> 
+        </main>
+
+         <footer>
+        <p> &copy; 2025 Global Lingua | Academia de idiomas internacional </p>
+    </footer> 
+</body>
+</html>
